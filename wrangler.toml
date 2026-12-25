@@ -1,0 +1,12 @@
+name = "global-tax-fx-mcp"
+main = "src/worker.js"
+compatibility_date = "2025-12-01"
+workers_dev = true
+
+[[services]]
+binding = "TAX_FX_API"
+service = "global-tax-fx-api"
+
+[[services]]
+binding = "HOLIDAYS_SLA_API"
+service = "global-holidays-sla-api"

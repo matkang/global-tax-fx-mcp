@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.workers.minjae-nova.global-tax-fx-mcp/global-tax-fx",
+  "title": "Global Tax, FX & SLA",
+  "description": "VAT/GST/sales tax, VAT ID validation, live ECB FX, business days, SLA and invoice quotes.",
+  "repository": {
+    "url": "https://github.com/matkang/global-tax-fx-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://rapidapi.com/user/minjaenova",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://global-tax-fx-mcp.minjae-nova.workers.dev/mcp"
+    }
+  ]
+}

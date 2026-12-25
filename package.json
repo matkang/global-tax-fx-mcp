@@ -1,0 +1,10 @@
+{
+  "name": "global-tax-fx-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Remote MCP server for global VAT/GST/US sales tax calculation, VAT ID validation with EU VIES, live ECB currency conversion, business days and SLA due dates, and cross-border invoice quotes.",
+  "scripts": {
+    "test": "node --test tests/mcp.test.mjs"
+  }
+}
